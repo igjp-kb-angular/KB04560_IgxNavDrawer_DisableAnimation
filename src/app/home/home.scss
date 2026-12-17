@@ -1,0 +1,14 @@
+@use '@infragistics/igniteui-angular/theming' as *;
+
+.outer-wrapper {
+  display: flex;
+  height: 100vh;
+}
+
+.main {
+  flex: 1;
+}
+
+.content {
+  padding: 1em;
+}

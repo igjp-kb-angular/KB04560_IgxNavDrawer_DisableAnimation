@@ -1,0 +1,15 @@
+<div class="outer-wrapper">
+  <!-- disableAnimation を true にすると、開閉のアニメーションが無効になる -->
+  <igx-nav-drawer #nav id="project-menu" [isOpen]="true" [disableAnimation]="true" [enableGestures]="true" width="280px">
+    <ng-template igxDrawer>
+      <span igxDrawerItem [isHeader]="true">Views</span>
+      <span igxDrawerItem igxRipple>Home</span>
+    </ng-template>
+  </igx-nav-drawer>
+  <div class="main">
+    <igx-navbar title="igx-navigation-drawer-disable-animation" actionButtonIcon="menu" (action)="nav.toggle()"></igx-navbar>
+    <div class="content">
+      <p>左上のメニューボタンで、ナビゲーションドロワーを開閉できます。アニメーションは無効です。</p>
+    </div>
+  </div>
+</div>
